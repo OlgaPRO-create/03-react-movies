@@ -16,5 +16,5 @@ export default async function fetchMovies(query: string): Promise<Movie[]> {
       },
     }
   );
-  return response.data.result;
+  return response.data.results;
 }
