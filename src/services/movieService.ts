@@ -1,7 +1,7 @@
 import axios from "axios";
 import type { Movie } from "../types/movie";
 export type MovieHttpResponse = {
-  result: Movie[];
+  results: Movie[];
 };
 export default async function fetchMovies(query: string): Promise<Movie[]> {
   const response = await axios.get<MovieHttpResponse>(
