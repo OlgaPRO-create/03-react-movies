@@ -1,10 +1,10 @@
 import toast from "react-hot-toast";
 import styles from "./SearchBar.module.css";
 
-type UserFormProps = {
+type SearchBarProps = {
   onSubmit: (value: string) => void;
 };
-export default function SearchBar({ onSubmit }: UserFormProps) {
+export default function SearchBar({ onSubmit }: SearchBarProps) {
   const handleSubmit = (FormData: FormData) => {
     const query = FormData.get("query") as string;
     if (query.trim() === "") {
